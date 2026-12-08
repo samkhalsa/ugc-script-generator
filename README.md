@@ -31,6 +31,22 @@ Script: out/tiktok-1a2b3c4d/yourbrand.md
 
 **Want someone to run your UGC campaign for you?** [Talk to me](#run-my-campaign-for-me).
 
+## What comes out
+
+A real run. The reference is a tattoo skit with 4.7M views: a guy plays himself and a tattoo artist who won't just do the tattoo he asked for. The brand is Tally, a made-up budgeting app ([playbook.example.json](playbook.example.json)), whose rules say the name is never spoken out loud.
+
+The generator kept the skit and swapped the target: the tattoo artist became your bank app.
+
+| Time | Who | Line | You |
+| --- | --- | --- | --- |
+| 0:00–0:03 | You | "Checking my bank app before payday and it's like, oh," | Eyes closed, pained face, then open your eyes to camera. |
+| 0:08–0:09 | You | "Sorry. Let me rephrase that." | Snap back to neutral, deadpan stare into the lens. |
+| 0:09–0:15 | You | "How about you hold my money and just tell me what I can spend? Alright, how does that sound?" | Prayer hands, wide eyes, fake-sweet tone. |
+| 0:28–0:32 | You (as bank app) | "You know what? Given your energy, why don't we look at a pie chart of everything you did in March?" | Stroke your chin, then lean in with open-hand pitch gestures. |
+| 0:45–0:49 | ⭐ You | "Oh wait. This app already does that. And it's free." | Flip the phone up: Tally home screen, logo in frame, hold still 4 seconds. |
+
+That's 5 of its 13 beats. The full page, with the setup, shot list, do and don't, caption and four other flavors, is in [examples/tally.md](examples/tally.md). It took about a minute and passed all eight checks.
+
 ## Why copy a video instead of writing one
 
 Most UGC scripts fail because somebody sat down and wrote them. A video that already did a million views has a hook, a pace and an ending that a real audience already voted on. So the generator doesn't invent anything. It takes one video that worked, writes down exactly what happens in it, and changes only what your product forces it to change.
