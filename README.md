@@ -161,7 +161,7 @@ If the setup above is more than you want to deal with, the same generator is bui
 
 I run UGC campaigns for brands: sourcing the creators, writing the scripts with this, and managing the posting week to week. If you'd rather hand the whole thing off, get in touch.
 
-→ **[samit@penseum.com](mailto:samit@penseum.com)**
+→ DM **[@samitkhalsa](https://x.com/samitkhalsa)** on X, or email **[samit@spreadsauce.com](mailto:samit@spreadsauce.com)**
 
 ## Development
 
