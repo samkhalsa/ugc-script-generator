@@ -1,0 +1,22 @@
+{
+  "brand": "Tally",
+  "product": "Tally is a free budgeting app for people in their twenties. You connect your bank, it sorts every purchase on its own, and it tells you one number: what you can spend today without wrecking the month.",
+  "core_features": "The daily number (safe to spend today). Automatic sorting of every purchase. Subscriptions list with one-tap cancel reminders. Weekly recap every Sunday.",
+  "outcomes": "You stop checking your bank app in a panic. You know if you can afford the thing before you buy it. You find subscriptions you forgot about.",
+  "niche": "Personal finance for people who hate spreadsheets",
+  "audience": "College students and people in their first job, 19 to 27, mostly in the US. Paid twice a month, rent is the big bill.",
+  "voice": "A friend who is good with money and not smug about it. Short sentences. A bit self-deprecating.",
+  "banned_wording": "get rich, passive income, financial freedom, guaranteed, hack",
+  "every_script_rules": "The app is free: say so once. Never show a real bank balance, use the demo account. Never give investing advice.",
+  "props": "Phone with the Tally demo account logged in. A receipt or a coffee cup helps.",
+  "demo_walkthrough": "1. Home screen with the daily number, logo in frame. 2. Tap the number to see how it's worked out. 3. Subscriptions list, scroll once. 4. Sunday recap card.",
+  "posting": "Film → send the cut for approval → post ONLY the approved cut → TikTok first, same video to IG Reels",
+  "rules": {
+    "spoken_name": "lists",
+    "logo_s_walkthrough": 3,
+    "logo_s_list": 2,
+    "keep_result_claims": false,
+    "hashtag": "tallyapp",
+    "discontinued": ["crypto tracking"]
+  }
+}

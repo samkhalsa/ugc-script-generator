@@ -1,0 +1,24 @@
+{
+  "name": "ugc-script-generator",
+  "version": "0.1.0",
+  "description": "Paste a viral TikTok or Reel, get a filmable UGC script for your brand. The open source script generator from Sauce.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "bin": { "ugc-script": "./bin/ugc-script.mjs" },
+  "scripts": {
+    "script": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.128.0",
+    "tsx": "^4.19.0",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
